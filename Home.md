@@ -1,4 +1,4 @@
-http://3dish-volumetric-editor.googlecode.com/svn/trunk/images/cole-anstey-engine.png
+![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/cole-anstey-engine.png)
 This project is a 3d'ish volumetric editor for creating and editing voxel graphics.
 
 The images below show v2 of the voxel editor supporting up to 128x128x128 blocks; which is written in c# and xna.
@@ -28,7 +28,7 @@ It seems to all work pretty quickly (once the engine data is processed) though a
 
 The following image shows a red colour being added to a initial black background and the algorithm grouping the pixels together into logical groups.
 
-http://3dish-volumetric-editor.googlecode.com/svn/trunk/images/super-pixels.png
+![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/super-pixels.png)
 
 1st image contains x1 super pixel
 
@@ -42,8 +42,8 @@ The yellow bars are trixels which have been changed.  When the voxel is saved th
 Each trixel face is edited independently of the overall three dimensional trixel;
 so a trixel could have only one coloured face if desired.
 
-http://3dish-volumetric-editor.googlecode.com/svn/trunk/images/Voxel-editor1.png
+![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/Voxel-editor1.png)
 
 *Voxel representation*
 
-http://3dish-volumetric-editor.googlecode.com/svn/trunk/images/Voxel-editor2.png
+![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/Voxel-editor2.png)
