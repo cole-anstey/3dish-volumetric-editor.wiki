@@ -24,7 +24,7 @@ Once this post processing is done and saved its pretty quick to load into an eng
 
 It seems to all work pretty quickly (once the engine data is processed) though at some future time I might find it doesn't scale and goes horribly wrong?
 
-*Super pixels*
+**Super pixels**
 
 The following image shows a red colour being added to a initial black background and the algorithm grouping the pixels together into logical groups.
 
@@ -36,7 +36,7 @@ The following image shows a red colour being added to a initial black background
 
 3rd image contains x13 super pixels
 
-*Voxel editor*
+**Voxel editor**
 
 The yellow bars are trixels which have been changed.  When the voxel is saved these changes turn to green.  A feature like this is sometimes seen in text editors.
 Each trixel face is edited independently of the overall three dimensional trixel;
@@ -44,6 +44,6 @@ so a trixel could have only one coloured face if desired.
 
 ![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/Voxel-editor1.png)
 
-*Voxel representation*
+**Voxel representation**
 
 ![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/Voxel-editor2.png)
