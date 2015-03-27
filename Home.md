@@ -1,5 +1,5 @@
 ![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/cole-anstey-engine.png)
-**volumetric editor** by Cole Anstey 
+**volumetric (voxel) editor** by Cole Anstey 
 
 This project is a 3d'ish volumetric editor for creating and editing voxel graphics.
 
