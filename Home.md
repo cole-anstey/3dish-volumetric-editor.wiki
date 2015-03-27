@@ -1,4 +1,6 @@
 ![](https://github.com/cole-anstey/3dish-volumetric-editor/blob/master/images/cole-anstey-engine.png)
+**volumetric editor** by Cole Anstey 
+
 This project is a 3d'ish volumetric editor for creating and editing voxel graphics.
 
 The images below show v2 of the voxel editor supporting up to 128x128x128 blocks; which is written in c# and xna.
